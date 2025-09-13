@@ -1,3 +1,0 @@
-calculadora_dark-copia.py
-calculadora_oscura-copia.py
-calculadora_prueba-copia.py
