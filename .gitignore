@@ -1,0 +1,33 @@
+# Archivos de entornos virtuales
+venv/
+env/
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+
+# Archivos de instalación
+*.egg-info/
+dist/
+build/
+
+# Logs y datos de desarrollo
+*.log
+*.sqlite3
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Otros archivos que no quieras subir
+config_private.py
+calculadora_prueba-copia.py
+calculadora-dark-copia.py
+calculadora_osura-copia.py
+datos_sensibles/
