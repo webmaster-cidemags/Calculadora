@@ -27,7 +27,7 @@ build/
 
 # Otros archivos que no quieras subir
 config_private.py
-calculadora_prueba-copia.py
-calculadora-dark-copia.py
-calculadora_osura-copia.py
+calculadora_prueba - copia.py
+calculadora_dark - copia.py
+calculadora_oscura - copia.py
 datos_sensibles/
