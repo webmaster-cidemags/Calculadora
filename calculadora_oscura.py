@@ -1,6 +1,6 @@
 import tkinter as tk
 from tkinter import ttk
-
+#esta calculadora se hizo con UI usando IA DEEPSEEK
 class Calculadora:
     def __init__(self, root):
         self.root = root
